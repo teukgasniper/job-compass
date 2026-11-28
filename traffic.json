@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 02:46",
+ "updated": "2026-11-29 08:57",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -300,9 +300,14 @@
     957
    ],
    "20261128": [
-    1966,
-    1184,
-    1027
+    2133,
+    1288,
+    1118
+   ],
+   "20261129": [
+    203,
+    126,
+    109
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -602,9 +607,14 @@
     494
    ],
    "20261128": [
-    1079,
-    502,
-    488
+    1226,
+    546,
+    528
+   ],
+   "20261129": [
+    285,
+    57,
+    55
    ]
   },
   "ac.ddolbestory.com": {
@@ -904,9 +914,14 @@
     14
    ],
    "20261128": [
-    42,
-    31,
+    43,
+    34,
     17
+   ],
+   "20261129": [
+    2,
+    2,
+    2
    ]
   },
   "hiring01.ddolbestory.com": {
@@ -1464,13 +1479,19 @@
     "m.search.naver.com": 2
    },
    "20261128": {
-    "(direct)": 1734,
-    "l.threads.com": 108,
-    "(not set)": 94,
+    "(direct)": 1888,
+    "l.threads.com": 113,
+    "(not set)": 97,
+    "google": 14,
     "m.search.naver.com": 13,
-    "google": 10,
-    "chatgpt.com": 4,
+    "chatgpt.com": 5,
     "naver": 3
+   },
+   "20261129": {
+    "(direct)": 196,
+    "l.threads.com": 3,
+    "(not set)": 2,
+    "google": 2
    }
   },
   "hiring03.ddolbestory.com": {
@@ -1962,14 +1983,22 @@
     "threads": 1
    },
    "20261128": {
-    "(direct)": 843,
-    "(not set)": 90,
-    "google": 48,
-    "l.threads.com": 46,
+    "(direct)": 959,
+    "(not set)": 94,
+    "google": 52,
+    "l.threads.com": 47,
     "m.search.naver.com": 29,
+    "chatgpt.com": 24,
     "naver": 19,
-    "chatgpt.com": 2,
     "naver.com": 2
+   },
+   "20261129": {
+    "(direct)": 116,
+    "(not set)": 104,
+    "chatgpt.com": 47,
+    "google": 15,
+    "l.threads.com": 2,
+    "naver": 1
    }
   },
   "ac.ddolbestory.com": {
@@ -2299,11 +2328,15 @@
     "naver": 2
    },
    "20261128": {
-    "(direct)": 16,
+    "(direct)": 17,
     "(not set)": 9,
     "m.search.naver.com": 8,
     "google": 6,
     "naver": 3
+   },
+   "20261129": {
+    "(direct)": 1,
+    "naver": 1
    }
   },
   "hiring01.ddolbestory.com": {
