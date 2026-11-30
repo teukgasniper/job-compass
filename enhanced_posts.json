@@ -22654,5 +22654,66 @@
    "language": null,
    "written": null
   }
+ },
+ "GJ-400523": {
+  "at": "2026-11-30 23:19",
+  "url": "https://hiring03.ddolbestory.com/2026/11/gj-400523.html",
+  "source": "2026년도 제6회 국립과학수사연구원 공무직 채용시험 공고문.pdf",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "시설관리원 2명, 일반경비원 3명, 환경실무원 2명 등 총 7명을 뽑아요.",
+    "columns": [
+     "시설관리원",
+     "일반경비원",
+     "환경실무원"
+    ],
+    "rows": [
+     {
+      "label": "전체",
+      "values": [
+       2,
+       3,
+       2
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "자격요건 충족 여부 및 직무 적격성 서면 심사",
+     "note": "5배수 초과 시 5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류 합격자 발표",
+     "date": "12월 11일(금)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접전형",
+     "date": "12월 17일(목)",
+     "desc": "직무수행 능력·전문지식·적격성 종합 평가",
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "최종 결과 발표",
+     "date": "12월 22일(화)",
+     "desc": "신체검사·자격증 및 경력 검증 후 임용"
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }
