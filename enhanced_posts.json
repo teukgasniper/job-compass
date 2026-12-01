@@ -22715,5 +22715,163 @@
    "language": null,
    "written": null
   }
+ },
+ "WK-187073": {
+  "at": "2026-12-01 15:02",
+  "url": "https://hiring03.ddolbestory.com/2026/11/amore-wk187073.html",
+  "source": "기업 채용 페이지 (https://careers.apgroup.com/job/%EC%98%A4%EC%82%B0-%EC%8B%A0%EC%9E%85-2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-AMOREPACIFIC-%EC%8B%A0%EC%9E%85%EC%82%AC%EC%9B%90-%EC%B1%84%EC%9A%A9_%ED%92%88%EC%A7%88-%EA%B4%80%EB%A6%AC/1370756366/)",
+  "parts": [
+   "language",
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": {
+    "label": "대졸 이상",
+    "text": "학사 이상, 기졸업자 또는 2027년 2월 졸업예정자",
+    "open": false
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월",
+     "desc": null,
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "2단계 — AI 온라인 검사",
+     "date": "12월",
+     "desc": "역량·영어·AI활용능력 검사",
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 1차면접",
+     "date": "1월 초",
+     "desc": null,
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "4단계 — 인턴 실습",
+     "date": "1월 중~2월 중",
+     "desc": "4주간 full-time 인턴 실습 진행",
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "5단계 — Culture Fit면접/2차면접",
+     "date": "2월",
+     "desc": null,
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "최종합격",
+     "date": null,
+     "desc": "2027년 3월 2일 입사 예정",
+     "note": null
+    }
+   ],
+   "language": {
+    "title": "어학 기준",
+    "text": "영어 말하기(OPIc, 토익스피킹 등) 성적 제출이 필수예요. 해외대학(4년제 이상) 졸업자는 제출 의무가 없어요.",
+    "highlight": "성적 제출이 필수"
+   },
+   "written": null
+  }
+ },
+ "307564": {
+  "at": "2026-12-01 15:02",
+  "url": "https://hiring03.ddolbestory.com/2026/11/job-307564.html",
+  "source": "지원직 채용공고.zip",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "올림픽공원, 미사경정공원, 광명스피돔 등 13개 근무지에서 미화(남) 17명, 미화(여) 18명을 뽑아요.",
+    "columns": [
+     "올림픽공원",
+     "올림픽파크텔",
+     "일산올림픽 스포츠센터",
+     "미사경정공원",
+     "광명스피돔",
+     "광명스피돔 고객편익센터",
+     "경륜경정총괄본부"
+    ],
+    "rows": [
+     {
+      "label": "미화(남)",
+      "values": [
+       5,
+       1,
+       1,
+       2,
+       3,
+       2,
+       3
+      ]
+     },
+     {
+      "label": "미화(여)",
+      "values": [
+       11,
+       null,
+       null,
+       2,
+       4,
+       1,
+       null
+      ]
+     }
+    ],
+    "note": "경륜경정총괄본부 값은 관악·부천·산본지사 인원(각 1명)을 합산한 거예요."
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "학력 제한 없음, 임용예정일 기준 정년(만 65세) 미도래자",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "경력·자격·교육사항, 자기소개서 평가",
+     "note": "채용예정인원 5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 발표",
+     "date": "12월 14일(월)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접전형",
+     "date": "12월 16일(수)",
+     "desc": "직무수행능력(지식, 태도 등) 평가",
+     "note": "채용예정인원 1배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "면접전형 발표",
+     "date": "12월 17일(목)"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "12월 30일(수)",
+     "desc": "채용구비서류 접수·검증 후 임용"
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }
