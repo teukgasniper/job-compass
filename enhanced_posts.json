@@ -22873,5 +22873,280 @@
    "language": null,
    "written": null
   }
+ },
+ "307618": {
+  "at": "2026-12-02 12:25",
+  "url": "https://hiring03.ddolbestory.com/2026/11/job-307618.html",
+  "source": "(2027-1) 한국노인인력개발원 정규직(일반신입·고졸신입) 채용 공고문.pdf",
+  "parts": [
+   "crew",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "일반신입(일반행정) 9명, 고졸신입(일반행정) 1명을 뽑아요.",
+    "columns": [
+     "일반신입(행정)",
+     "고졸신입(행정)"
+    ],
+    "rows": [
+     {
+      "label": "일반신입",
+      "values": [
+       9,
+       null
+      ]
+     },
+     {
+      "label": "고졸신입",
+      "values": [
+       null,
+       1
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "일반신입(일반행정)은 학력 제한 없음",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류심사",
+     "date": "~12월 21일(월)",
+     "desc": "정량평가(자격증·교육·경력)+정성평가(자소서)",
+     "note": "10배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류 합격자 발표",
+     "date": "~12월 21일(월)"
+    },
+    {
+     "type": "notice",
+     "label": "증빙자료 제출",
+     "date": "~12월 24일(목)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기시험",
+     "date": "1월 2일(토)",
+     "desc": "직업공통능력 60문항+직무수행능력 20문항",
+     "note": "5배수 선발, 60% 미만 과락"
+    },
+    {
+     "type": "notice",
+     "label": "필기합격자 발표",
+     "date": "~1월 5일(화)"
+    },
+    {
+     "type": "notice",
+     "label": "통합역량검사·AI면접심사",
+     "date": "~1월 6일(수)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접심사",
+     "date": "~1월 15일(금)",
+     "desc": "자세·가치관, 논리력, 전문지식, 직무이해도 평가",
+     "note": "구조화 면접"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "~1월 22일(금)",
+     "desc": null
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기는 직업공통능력(60문항)과 직무수행능력(20문항)으로 봐요. 총 80문항이에요.",
+    "highlight": "80문항",
+    "subjects": [
+     {
+      "name": "직업공통능력",
+      "count": "60문항",
+      "scope": "문제해결능력, 수리능력, 의사소통능력, 자기관리능력",
+      "note": "각 15문항",
+      "ncs": false
+     },
+     {
+      "name": "직무수행능력",
+      "count": "20문항",
+      "scope": "노인일자리법, 행정학, 경영학, 사회복지학",
+      "note": "고졸신입은 미시행",
+      "ncs": false
+     }
+    ],
+    "callout": null
+   }
+  }
+ },
+ "307612": {
+  "at": "2026-12-02 12:25",
+  "url": "https://hiring03.ddolbestory.com/2026/11/redcross-307612.html",
+  "source": "채용공고문.pdf",
+  "parts": [
+   "crew",
+   "language",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "간호직 41명, 보건직 6명, 운수직 6명을 뽑아요.",
+    "columns": [
+     "간호직",
+     "보건직",
+     "운수직"
+    ],
+    "rows": [
+     {
+      "label": "최초 임용자",
+      "values": [
+       19,
+       null,
+       6
+      ]
+     },
+     {
+      "label": "임용 대기자",
+      "values": [
+       22,
+       6,
+       null
+      ]
+     }
+    ],
+    "note": "간호직 최초임용 19명 중 보훈 제한경쟁 6명 포함돼요."
+   },
+   "edu": {
+    "label": "면허·자격 필수",
+    "text": "간호사·임상병리사 면허 또는 제1종 대형 운전면허 소지(예정)자",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "직종별 지표 100점+가점 15점, 고득점자 서열순",
+     "note": "간호직·보건직 3배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 31일(목)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접전형",
+     "date": "1월 11일~15일",
+     "desc": "다대다 종합 면접(인성 및 상황 면접 등)",
+     "note": null
+    },
+    {
+     "type": "notice",
+     "label": "면접전형 합격자 발표",
+     "date": "2월 5일(금)"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "2월 19일(금)",
+     "desc": "신체검사·진위확인 후 임용"
+    }
+   ],
+   "language": {
+    "title": "어학 기준 (간호직·보건직, 서류전형 가점)",
+    "text": "토익 600점, 뉴텝스 227점, 일본어 JPT 600점 또는 중국어 신HSK 4급 이상 보유자는 가점받을 수 있어요.",
+    "highlight": "토익 600점"
+   },
+   "written": null
+  }
+ },
+ "307641": {
+  "at": "2026-12-02 12:25",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307641.html",
+  "source": "채용공고문.pdf",
+  "parts": [
+   "crew",
+   "language",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "정규직 위생(미화) 1명, 계약직 사업운영및행정지원 2명, 연구관리 3명을 뽑아요.",
+    "columns": [
+     "위생(미화)",
+     "사업운영및행정지원",
+     "연구관리"
+    ],
+    "rows": [
+     {
+      "label": "정규직(공무직)",
+      "values": [
+       1,
+       null,
+       null
+      ]
+     },
+     {
+      "label": "계약직(계약제직원)",
+      "values": [
+       null,
+       2,
+       3
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류심사",
+     "date": "12월 21일(월)",
+     "desc": "교육·자격·경력사항 및 자기소개서, 직무능력기술서 평가",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류심사 합격자 발표",
+     "date": "12월 22일(화)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접심사",
+     "date": "12월 28일(월)",
+     "desc": "역량심사 면접(100%): 업무수행능력, 전문지식 등 평가",
+     "note": "1배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "면접심사 합격자 발표",
+     "date": "12월 29일(화)"
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "2027년 1월 11일(월)",
+     "desc": "결격사유 조회 및 신체검사 등 적격심사 후 임용"
+    }
+   ],
+   "language": {
+    "title": "어학 기준",
+    "text": "외국인 관람객 응대, 국제교류 등 직무수행을 위해 공인 어학성적을 입사지원서에 기재해야 해요.",
+    "highlight": "공인 어학성적"
+   },
+   "written": null
+  }
  }
 }
