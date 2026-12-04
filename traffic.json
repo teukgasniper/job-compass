@@ -1,14 +1,9 @@
 {
- "updated": "2026-12-03 12:01",
+ "updated": "2026-12-04 13:45",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
   "hiring.ddolbestory.com": {
-   "20261004": [
-    202,
-    131,
-    109
-   ],
    "20261005": [
     379,
     259,
@@ -305,17 +300,17 @@
     1064
    ],
    "20261203": [
-    438,
-    256,
-    237
+    2441,
+    1559,
+    1386
+   ],
+   "20261204": [
+    337,
+    214,
+    187
    ]
   },
   "hiring03.ddolbestory.com": {
-   "20261004": [
-    246,
-    87,
-    77
-   ],
    "20261005": [
     373,
     161,
@@ -612,17 +607,17 @@
     631
    ],
    "20261203": [
-    391,
-    154,
-    149
+    1844,
+    821,
+    769
+   ],
+   "20261204": [
+    290,
+    114,
+    106
    ]
   },
   "ac.ddolbestory.com": {
-   "20261004": [
-    32,
-    30,
-    14
-   ],
    "20261005": [
     20,
     17,
@@ -919,17 +914,17 @@
     18
    ],
    "20261203": [
-    6,
-    2,
-    2
+    25,
+    15,
+    11
+   ],
+   "20261204": [
+    8,
+    5,
+    5
    ]
   },
   "hiring01.ddolbestory.com": {
-   "20261004": [
-    1,
-    1,
-    1
-   ],
    "20261005": [
     1,
     1,
@@ -969,11 +964,6 @@
  },
  "sources": {
   "hiring.ddolbestory.com": {
-   "20261004": {
-    "(direct)": 190,
-    "l.threads.com": 11,
-    "claude.ai": 1
-   },
    "20261005": {
     "(direct)": 362,
     "l.threads.com": 12,
@@ -1483,19 +1473,23 @@
     "m.search.naver.com": 3
    },
    "20261203": {
-    "(direct)": 393,
-    "l.threads.com": 29,
-    "m.search.naver.com": 6,
-    "(not set)": 5,
-    "m.facebook.com": 3,
-    "google": 2
+    "(direct)": 2246,
+    "l.threads.com": 152,
+    "m.search.naver.com": 20,
+    "google": 10,
+    "naver": 10,
+    "m.facebook.com": 3
+   },
+   "20261204": {
+    "(direct)": 283,
+    "(not set)": 35,
+    "l.threads.com": 16,
+    "google": 1,
+    "naver": 1,
+    "ntp.msn.com": 1
    }
   },
   "hiring03.ddolbestory.com": {
-   "20261004": {
-    "(direct)": 234,
-    "l.threads.com": 12
-   },
    "20261005": {
     "(direct)": 358,
     "l.threads.com": 11,
@@ -1997,18 +1991,24 @@
     "m.search.naver.com": 18
    },
    "20261203": {
-    "(direct)": 302,
-    "(not set)": 43,
-    "m.search.naver.com": 26,
-    "l.threads.com": 14,
-    "google": 6
+    "(direct)": 1639,
+    "l.threads.com": 92,
+    "google": 40,
+    "m.search.naver.com": 40,
+    "naver": 21,
+    "bing": 7,
+    "l.instagram.com": 3,
+    "m.facebook.com": 1
+   },
+   "20261204": {
+    "(direct)": 186,
+    "(not set)": 74,
+    "l.threads.com": 19,
+    "google": 10,
+    "naver": 1
    }
   },
   "ac.ddolbestory.com": {
-   "20261004": {
-    "(direct)": 29,
-    "l.threads.com": 3
-   },
    "20261005": {
     "(direct)": 15,
     "google": 2,
@@ -2342,13 +2342,17 @@
     "google": 2
    },
    "20261203": {
-    "m.search.naver.com": 6
+    "(direct)": 14,
+    "m.search.naver.com": 6,
+    "bing": 4,
+    "naver": 1
+   },
+   "20261204": {
+    "(direct)": 5,
+    "google": 3
    }
   },
   "hiring01.ddolbestory.com": {
-   "20261004": {
-    "(direct)": 1
-   },
    "20261005": {
     "(direct)": 1
    },
