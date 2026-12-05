@@ -23505,5 +23505,84 @@
     "callout": null
    }
   }
+ },
+ "307308": {
+  "at": "2026-12-05 17:20",
+  "url": "https://hiring03.ddolbestory.com/2026/11/job-307308.html",
+  "source": "2027년도 신입사원 신규채용 공고문.pdf",
+  "parts": [
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": {
+    "label": "학력무관",
+    "text": "블라인드채용으로 성별·학력·연령·거주지 제한 없음",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 11일~22일",
+     "desc": "정량평가(지원자격·경력)+정성평가(자기소개서)",
+     "note": "10배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 28일(월)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기전형",
+     "date": "1월 9일(토)",
+     "desc": "NCS직업공통능력 50문항+직무수행능력 50문항",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기전형 합격자 발표",
+     "date": "1월 14일(목)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접전형",
+     "date": "1월 18일(월)",
+     "desc": "구조화된 종합면접(개별·그룹, 1인 15분 내외)",
+     "note": "1배수 선발"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "1월 21일(목)",
+     "desc": "예비합격자 3배수 별도 선정"
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기는 NCS직업공통능력과 직무수행능력으로 봐요. 총 100문항이에요.",
+    "highlight": "100문항",
+    "subjects": [
+     {
+      "name": "NCS직업공통능력",
+      "count": "50문항",
+      "scope": "의사소통, 문제해결능력, 대인관계능력, 디지털능력, 직업윤리",
+      "note": null,
+      "ncs": true
+     },
+     {
+      "name": "직무수행능력",
+      "count": "50문항",
+      "scope": "기업교육, 총무, 사무행정, 기관특화(건설기술인교육훈련)",
+      "note": null,
+      "ncs": false
+     }
+    ],
+    "callout": null
+   }
+  }
  }
 }
