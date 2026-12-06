@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 03:22",
+ "updated": "2026-12-06 09:31",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -300,9 +300,14 @@
     521
    ],
    "20261205": [
-    704,
-    383,
-    315
+    708,
+    385,
+    316
+   ],
+   "20261206": [
+    68,
+    43,
+    38
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -602,9 +607,14 @@
     301
    ],
    "20261205": [
-    545,
-    187,
+    563,
+    188,
     178
+   ],
+   "20261206": [
+    87,
+    24,
+    24
    ]
   },
   "ac.ddolbestory.com": {
@@ -907,6 +917,11 @@
     19,
     14,
     8
+   ],
+   "20261206": [
+    2,
+    2,
+    2
    ]
   },
   "hiring01.ddolbestory.com": {
@@ -1451,12 +1466,18 @@
     "ntp.msn.com": 1
    },
    "20261205": {
-    "(direct)": 585,
+    "(direct)": 589,
     "(not set)": 50,
     "l.threads.com": 49,
     "google": 10,
     "m.search.naver.com": 9,
     "chatgpt.com": 1
+   },
+   "20261206": {
+    "(direct)": 61,
+    "(not set)": 5,
+    "google": 1,
+    "naver": 1
    }
   },
   "hiring03.ddolbestory.com": {
@@ -1968,12 +1989,17 @@
     "threads": 3
    },
    "20261205": {
-    "(direct)": 421,
+    "(direct)": 439,
     "(not set)": 80,
     "l.threads.com": 25,
     "m.search.naver.com": 10,
     "google": 8,
     "naver": 1
+   },
+   "20261206": {
+    "(direct)": 51,
+    "(not set)": 19,
+    "google": 17
    }
   },
   "ac.ddolbestory.com": {
@@ -2318,6 +2344,9 @@
     "google": 2,
     "m.search.naver.com": 1,
     "naver": 1
+   },
+   "20261206": {
+    "(direct)": 2
    }
   },
   "hiring01.ddolbestory.com": {
