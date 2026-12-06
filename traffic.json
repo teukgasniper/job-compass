@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 09:31",
+ "updated": "2026-12-06 17:04",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -302,12 +302,12 @@
    "20261205": [
     708,
     385,
-    316
+    306
    ],
    "20261206": [
-    68,
-    43,
-    38
+    197,
+    115,
+    100
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -609,12 +609,12 @@
    "20261205": [
     563,
     188,
-    178
+    176
    ],
    "20261206": [
-    87,
-    24,
-    24
+    172,
+    60,
+    60
    ]
   },
   "ac.ddolbestory.com": {
@@ -916,12 +916,12 @@
    "20261205": [
     19,
     14,
-    8
+    7
    ],
    "20261206": [
-    2,
-    2,
-    2
+    6,
+    4,
+    3
    ]
   },
   "hiring01.ddolbestory.com": {
@@ -1466,18 +1466,18 @@
     "ntp.msn.com": 1
    },
    "20261205": {
-    "(direct)": 589,
-    "(not set)": 50,
-    "l.threads.com": 49,
-    "google": 10,
-    "m.search.naver.com": 9,
+    "(direct)": 629,
+    "l.threads.com": 50,
+    "google": 15,
+    "m.search.naver.com": 13,
     "chatgpt.com": 1
    },
    "20261206": {
-    "(direct)": 61,
-    "(not set)": 5,
-    "google": 1,
-    "naver": 1
+    "(direct)": 167,
+    "l.threads.com": 13,
+    "naver": 8,
+    "(not set)": 7,
+    "google": 2
    }
   },
   "hiring03.ddolbestory.com": {
@@ -1989,17 +1989,18 @@
     "threads": 3
    },
    "20261205": {
-    "(direct)": 439,
-    "(not set)": 80,
-    "l.threads.com": 25,
-    "m.search.naver.com": 10,
-    "google": 8,
+    "(direct)": 511,
+    "l.threads.com": 26,
+    "m.search.naver.com": 15,
+    "google": 10,
     "naver": 1
    },
    "20261206": {
-    "(direct)": 51,
-    "(not set)": 19,
-    "google": 17
+    "(direct)": 120,
+    "(not set)": 21,
+    "google": 18,
+    "l.threads.com": 12,
+    "naver": 1
    }
   },
   "ac.ddolbestory.com": {
@@ -2346,7 +2347,8 @@
     "naver": 1
    },
    "20261206": {
-    "(direct)": 2
+    "(direct)": 5,
+    "m.search.naver.com": 1
    }
   },
   "hiring01.ddolbestory.com": {
