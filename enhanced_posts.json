@@ -23584,5 +23584,222 @@
     "callout": null
    }
   }
+ },
+ "307686": {
+  "at": "2026-12-07 03:10",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307686.html",
+  "source": "1. 2027년도 제1차 한국문학번역원 공개채용 공고문.pdf",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "정규직 4명, 공무직 1명, 일반계약직 11명, 체험형 청년인턴 12명을 뽑아요.",
+    "columns": [
+     "일반행정",
+     "사업운영",
+     "정보기술",
+     "시설공사",
+     "사서"
+    ],
+    "rows": [
+     {
+      "label": "정규직",
+      "values": [
+       1,
+       2,
+       1,
+       null,
+       null
+      ]
+     },
+     {
+      "label": "공무직",
+      "values": [
+       null,
+       null,
+       1,
+       null,
+       null
+      ]
+     },
+     {
+      "label": "일반계약직",
+      "values": [
+       2,
+       7,
+       1,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "체험형 청년인턴",
+      "values": [
+       2,
+       8,
+       1,
+       null,
+       1
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류심사",
+     "date": "12월 21일~23일",
+     "desc": "정성평가(가점·교육·외국어·자격·경험경력)",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류합격자 발표",
+     "date": "12월 28일(월)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접전형",
+     "date": "1월 11일~13일",
+     "desc": "직무 및 인성 면접",
+     "note": "1배수 선발"
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "1월 25일(월)",
+     "desc": "전력조회·채용신체검사 후 2월 1일 임용"
+    }
+   ],
+   "language": null,
+   "written": null
+  }
+ },
+ "307754": {
+  "at": "2026-12-07 03:10",
+  "url": "https://hiring03.ddolbestory.com/2026/12/snubh-307754.html",
+  "source": "채용공고(게시용)_업무지원직.pdf",
+  "parts": [
+   "crew",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "업무지원직 신입으로 외래 5명, 병동 25명, 린넨·멸균·세척·수선 5명을 뽑아요.",
+    "columns": [
+     "외래",
+     "병동",
+     "린넨·멸균·세척·수선"
+    ],
+    "rows": [
+     {
+      "label": "업무지원직(신입)",
+      "values": [
+       5,
+       25,
+       5
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 4일~14일",
+     "desc": "온라인 지원서 접수 및 응시요건으로 전형",
+     "note": null
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 21일(월)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 직무적성검사",
+     "date": "12월 21일~22일",
+     "desc": "온라인으로 실시",
+     "note": null
+    },
+    {
+     "type": "notice",
+     "label": "직무적성검사 합격자 발표",
+     "date": "12월 24일(목)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접전형",
+     "date": "2027년 1월 중",
+     "desc": null,
+     "note": "필요시 필기·실기 실무평가 병행"
+    },
+    {
+     "type": "final",
+     "title": "4단계 — 신체검사",
+     "date": "2027년 1월 중",
+     "desc": "면접전형 합격자에 한해 실시",
+     "note": null
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기는 직무적성검사이며 온라인으로 실시해요.",
+    "highlight": "직무적성검사",
+    "subjects": [],
+    "callout": null
+   }
+  }
+ },
+ "307433": {
+  "at": "2026-12-07 03:10",
+  "url": "https://hiring03.ddolbestory.com/2026/11/nmc-307433.html",
+  "source": "(게시) 2027년도 상반기 인턴 모집 공고.hwp",
+  "parts": [
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": {
+    "label": "면허·자격 필수",
+    "text": "의사면허 취득자 또는 해당연도 취득 예정자",
+    "open": false
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 필기시험",
+     "date": null,
+     "desc": "의사국가고시 전환성적으로 평가(65%)",
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접시험",
+     "date": "2월 3일(수)",
+     "desc": "면접 15% + 의대성적 20% 반영",
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "2월 5일(금)",
+     "desc": "개별 통보",
+     "note": null
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }
