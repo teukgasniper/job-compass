@@ -23801,5 +23801,101 @@
    "language": null,
    "written": null
   }
+ },
+ "307853": {
+  "at": "2026-12-08 08:13",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307853.html",
+  "source": "국악방송 직원 채용 공고문.pdf",
+  "parts": [
+   "crew",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "방송기술(라디오) 1명, 방송기술(라디오)_광주 1명을 뽑아요.",
+    "columns": [
+     "방송기술(라디오)",
+     "방송기술(라디오)_광주"
+    ],
+    "rows": [
+     {
+      "label": "정규직(6급 신입)",
+      "values": [
+       1,
+       1
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "학력, 성별, 연령 제한 없음",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 22일~29일",
+     "desc": "직무 관련 교육, 자기소개서, 직무수행계획서 평가(60점 미만 탈락)",
+     "note": "10배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 30일(수)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 2차전형(필기 및 인성)",
+     "date": "1월 11일~12일",
+     "desc": "직무 관련 지식 필기시험(단답형·서술형) + 인성검사",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "2차 전형 합격자 발표",
+     "date": "1월 19일(화)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 최종면접",
+     "date": "1월 22일(금)",
+     "desc": "정신자세, 전문지식, 창의성, 논리성 등 종합평가",
+     "note": "1배수 선발"
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "1월 28일(목)",
+     "desc": "인사위원회 개최 후 최종 발표"
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기는 수행예정업무 관련 지식과 응용능력을 평가하는 단답형·서술형 시험으로 봐요.",
+    "highlight": null,
+    "subjects": [
+     {
+      "name": "필기시험",
+      "count": null,
+      "scope": "수행예정업무 관련 지식, 응용능력",
+      "note": "단답형·서술형 출제",
+      "ncs": false
+     },
+     {
+      "name": "인성검사",
+      "count": null,
+      "scope": "근면성, 책임감, 협동성, 리더십, 집중력",
+      "note": null,
+      "ncs": false
+     }
+    ],
+    "callout": null
+   }
+  }
  }
 }
