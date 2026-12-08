@@ -23897,5 +23897,71 @@
     "callout": null
    }
   }
+ },
+ "307884": {
+  "at": "2026-12-08 20:12",
+  "url": "https://hiring03.ddolbestory.com/2026/12/lh-307884.html",
+  "source": "2026년도 한국토지주택공사 스포츠단 채용공고문.hwpx",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "레슬링 2명, 양궁 1명, 근대5종 1명으로 총 4명을 뽑아요.",
+    "columns": [
+     "레슬링",
+     "양궁",
+     "근대5종"
+    ],
+    "rows": [
+     {
+      "label": "채용인원",
+      "values": [
+       2,
+       1,
+       1
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "학력, 전공 제한 없음",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "경기실적(60) + 기본소양(40) 평가",
+     "note": "채용인원의 3배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 28일(월)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접전형",
+     "date": "1월 5일(화)",
+     "desc": "경기실적·업무수행능력·훈련태도·품성 등 종합평가",
+     "note": "서류합격자 대상 개별면접"
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "1월 6일(수)",
+     "desc": "면접 고득점순 1배수 선정, 신원조사 후 임용",
+     "note": "평균 80점 미만 부적격"
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }

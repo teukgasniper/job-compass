@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 08:13",
+ "updated": "2026-12-08 20:12",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -302,12 +302,12 @@
    "20261207": [
     712,
     422,
-    339
+    333
    ],
    "20261208": [
-    87,
-    45,
-    36
+    890,
+    587,
+    533
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -608,13 +608,13 @@
    ],
    "20261207": [
     814,
-    239,
-    219
+    240,
+    216
    ],
    "20261208": [
-    84,
-    26,
-    24
+    706,
+    303,
+    287
    ]
   },
   "ac.ddolbestory.com": {
@@ -919,9 +919,9 @@
     18
    ],
    "20261208": [
-    3,
-    4,
-    2
+    24,
+    17,
+    13
    ]
   },
   "hiring01.ddolbestory.com": {
@@ -1452,20 +1452,22 @@
     "google": 4
    },
    "20261207": {
-    "(direct)": 546,
-    "(not set)": 71,
-    "l.threads.com": 51,
+    "(direct)": 612,
+    "l.threads.com": 56,
     "naver": 16,
     "google": 11,
     "m.search.naver.com": 9,
     "chatgpt.com": 3,
-    "ntp.msn.com": 3
+    "ntp.msn.com": 3,
+    "bing": 1
    },
    "20261208": {
-    "(direct)": 78,
-    "(not set)": 4,
-    "l.threads.com": 4,
-    "m.search.naver.com": 1
+    "(direct)": 786,
+    "l.threads.com": 51,
+    "(not set)": 36,
+    "naver": 9,
+    "google": 4,
+    "m.search.naver.com": 4
    }
   },
   "hiring03.ddolbestory.com": {
@@ -1977,21 +1979,23 @@
     "m.facebook.com": 1
    },
    "20261207": {
-    "(direct)": 538,
-    "(not set)": 165,
-    "l.threads.com": 45,
+    "(direct)": 684,
+    "l.threads.com": 62,
     "naver": 36,
     "google": 13,
     "m.search.naver.com": 11,
+    "bing": 3,
     "m.naver.com": 2,
     "ntp.msn.com": 2
    },
    "20261208": {
-    "(direct)": 73,
-    "(not set)": 7,
-    "l.threads.com": 2,
-    "google": 1,
-    "naver": 1
+    "(direct)": 559,
+    "(not set)": 48,
+    "l.threads.com": 45,
+    "naver": 43,
+    "google": 8,
+    "m.search.naver.com": 2,
+    "bing": 1
    }
   },
   "ac.ddolbestory.com": {
@@ -2335,18 +2339,20 @@
     "google": 1
    },
    "20261207": {
-    "(direct)": 19,
-    "(not set)": 9,
+    "(direct)": 21,
+    "l.threads.com": 12,
     "naver": 7,
-    "l.threads.com": 6,
+    "bing": 2,
     "google": 2,
-    "bing": 1,
     "m.search.naver.com": 1
    },
    "20261208": {
-    "(direct)": 1,
-    "(not set)": 1,
-    "google": 1
+    "(direct)": 8,
+    "(not set)": 6,
+    "naver": 4,
+    "google": 3,
+    "m.search.naver.com": 2,
+    "bing": 1
    }
   },
   "hiring01.ddolbestory.com": {
