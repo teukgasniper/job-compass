@@ -23963,5 +23963,66 @@
    "language": null,
    "written": null
   }
+ },
+ "WK-187555": {
+  "at": "2026-12-09 20:55",
+  "url": "https://hiring03.ddolbestory.com/2026/12/lotte-wk187555.html",
+  "source": "기업 채용 페이지 (https://recruit.lotte.co.kr/apply/announcement/detail/22001982)",
+  "parts": [
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": {
+    "label": "대졸 이상",
+    "text": "2027년 2월 입사 가능한 학사 이상 학위 취득자 및 취득예정자(27년 2월 졸업예정자까지)",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "자기소개서 항목별 300자 이상 입력 필수",
+     "note": null
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 결과발표",
+     "date": "12월 말"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 직무테스트·조직적합진단",
+     "date": "1월 4일~6일",
+     "desc": "온라인 코딩테스트 또는 직무과제, 온라인 조직적합진단",
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 1차면접",
+     "date": null,
+     "desc": "역량면접(비대면)",
+     "note": null
+    },
+    {
+     "type": "step",
+     "title": "4단계 — 2차면접",
+     "date": null,
+     "desc": "인성면접(대면)",
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "채용검진 및 최종합격",
+     "date": "2027년 2월 중",
+     "desc": "채용검진 후 최종 합격, 입사 예정",
+     "note": null
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }
