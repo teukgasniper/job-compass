@@ -2,21 +2,6 @@
  "account": "jami",
  "posts": [
   {
-   "id": "WK-179842",
-   "instNm": "한화솔루션",
-   "title": "[케미칼] '26년 하반기 신입사원(엔지니어/R&D) 채용",
-   "combo_idx": 11,
-   "combo_cat": "monologue",
-   "hook": "📍자소서 쓰다가 연봉표 보고\n진짜인가 싶어서 다시 확인함",
-   "closer": "확인해보니 신입 공채 맞고, 평균연봉도 진짜였음",
-   "hook_type": "plain",
-   "tier": 1,
-   "logo": true,
-   "thread_id": "18097573082099835",
-   "comment_id": "18107446841249287",
-   "at": "2026-10-06 20:18"
-  },
-  {
    "id": "WK-180343",
    "instNm": "에스케이브로드밴드",
    "title": "2026년 Junior Talent 채용(Staff)",
@@ -8702,6 +8687,23 @@
    "comment_id": "17967053943254282",
    "at": "2026-12-10 16:28",
    "views": 277
+  },
+  {
+   "id": "CE-82377",
+   "instNm": "강원신용보증재단",
+   "title": "2027년 제1차 신입직원(일반직 6급) 채용",
+   "combo_idx": 5,
+   "combo_v": 3,
+   "combo_cat": "fact",
+   "hook": "📍신입 정규직 + 연봉 3600 이상\n소상공인 보증 서는 일로 입사함",
+   "closer": "보증서 한 장으로 사장님 자금줄 열어주는 자리, 공공기관에서 신입 뽑는 거임",
+   "hook_type": "plain",
+   "tier": 1,
+   "logo": true,
+   "urgent": false,
+   "thread_id": "18116915246215792",
+   "comment_id": "18580384390072677",
+   "at": "2026-12-10 19:26"
   }
  ],
  "logo_tried": {
