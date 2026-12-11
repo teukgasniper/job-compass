@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 03:50",
+ "updated": "2026-12-11 20:06",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -300,9 +300,14 @@
     822
    ],
    "20261210": [
-    577,
-    357,
-    302
+    775,
+    480,
+    398
+   ],
+   "20261211": [
+    852,
+    533,
+    474
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -602,9 +607,14 @@
     510
    ],
    "20261210": [
-    561,
-    201,
-    180
+    677,
+    261,
+    235
+   ],
+   "20261211": [
+    603,
+    231,
+    223
    ]
   },
   "ac.ddolbestory.com": {
@@ -904,8 +914,13 @@
     14
    ],
    "20261210": [
-    23,
-    20,
+    25,
+    21,
+    10
+   ],
+   "20261211": [
+    21,
+    10,
     10
    ]
   },
@@ -1437,12 +1452,18 @@
     "bing": 1
    },
    "20261210": {
-    "(direct)": 475,
-    "(not set)": 44,
-    "l.threads.com": 36,
-    "m.search.naver.com": 12,
+    "(direct)": 701,
+    "l.threads.com": 47,
+    "m.search.naver.com": 13,
+    "naver": 8,
     "google": 5,
-    "naver": 4,
+    "chatgpt.com": 1
+   },
+   "20261211": {
+    "(direct)": 745,
+    "l.threads.com": 52,
+    "(not set)": 44,
+    "google": 10,
     "chatgpt.com": 1
    }
   },
@@ -1962,13 +1983,21 @@
     "facebook.com": 1
    },
    "20261210": {
-    "(direct)": 418,
-    "(not set)": 81,
+    "(direct)": 601,
+    "l.threads.com": 27,
     "google": 23,
-    "l.threads.com": 20,
+    "naver": 13,
     "m.search.naver.com": 11,
-    "naver": 6,
     "threads": 2
+   },
+   "20261211": {
+    "(direct)": 443,
+    "(not set)": 88,
+    "l.threads.com": 37,
+    "google": 30,
+    "m.search.naver.com": 3,
+    "chatgpt.com": 1,
+    "threads": 1
    }
   },
   "ac.ddolbestory.com": {
@@ -2322,10 +2351,15 @@
     "naver": 1
    },
    "20261210": {
-    "(direct)": 16,
+    "(direct)": 18,
     "google": 5,
     "m.search.naver.com": 1,
     "naver": 1
+   },
+   "20261211": {
+    "(direct)": 15,
+    "m.search.naver.com": 4,
+    "chatgpt.com": 2
    }
   },
   "hiring01.ddolbestory.com": {
