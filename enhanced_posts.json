@@ -24341,5 +24341,335 @@
     "callout": null
    }
   }
+ },
+ "308024": {
+  "at": "2026-12-13 07:40",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-308024.html",
+  "source": "붙임1. 한국수목원정원관리원 2026년 제4차 신규직원 채용 공고.pdf",
+  "parts": [
+   "crew",
+   "language",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "일반직 29명, 전시직 22명, 전문직 2명, 공무직 7명 등 총 60명을 뽑아요.",
+    "columns": [
+     "3급",
+     "4급",
+     "5급가",
+     "5급나",
+     "공무직"
+    ],
+    "rows": [
+     {
+      "label": "일반직",
+      "values": [
+       1,
+       3,
+       24,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "전시직",
+      "values": [
+       null,
+       1,
+       17,
+       4,
+       null
+      ]
+     },
+     {
+      "label": "전문직",
+      "values": [
+       null,
+       null,
+       2,
+       null,
+       null
+      ]
+     },
+     {
+      "label": "공무직",
+      "values": [
+       null,
+       null,
+       null,
+       null,
+       7
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "학력·지역·성별 등 불합리한 제한 없이 공개경쟁으로 채용해요",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 29일~1월 12일",
+     "desc": "경력·자격증·영어성적·자기소개서 및 직무수행계획서 평가",
+     "note": "15배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "1월 13일(수)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기전형",
+     "date": "1월 16일(토)",
+     "desc": "직무상식(20점)+직업기초능력검사(40점)+인성검사",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기전형 합격자 발표",
+     "date": "1월 21일(목)"
+    },
+    {
+     "type": "final",
+     "title": "3단계 — 최종면접전형",
+     "date": "1월 26일~1월 29일",
+     "desc": "AI면접, 토론면접, 구조화면접(다대다)",
+     "note": "1배수 선발"
+    }
+   ],
+   "language": {
+    "title": "어학 기준 (5급가 일반행정·고객지원 등)",
+    "text": "영어성적 보유자를 우대하며, 토익 등 공인시험 점수는 서류전형에서 최대 20점까지 반영돼요.",
+    "highlight": "최대 20점"
+   },
+   "written": {
+    "summary": "필기는 직무상식(20문항)+직업기초능력검사(40문항)+인성검사로 치러요. 과목별 40점 미만이면 불합격이에요.",
+    "highlight": "60문항",
+    "subjects": [
+     {
+      "name": "직무상식",
+      "count": "20문항",
+      "scope": "채용직무별 관련 과목",
+      "note": null,
+      "ncs": false
+     },
+     {
+      "name": "직업기초능력검사",
+      "count": "40문항",
+      "scope": "의사소통능력, 문제해결능력, 대인관계능력, 조직이해능력",
+      "note": null,
+      "ncs": true
+     },
+     {
+      "name": "인성검사",
+      "count": "300문항(변경될 수 있음)",
+      "scope": "기본 인성 평가",
+      "note": "부적격 시 불합격",
+      "ncs": false
+     }
+    ],
+    "callout": null
+   }
+  }
+ },
+ "307974": {
+  "at": "2026-12-13 07:40",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307974.html",
+  "source": "항공안전기술원 2026년 4차 직원 채용공고★ 261209.png (이미지 공고문 → 10조각)",
+  "parts": [
+   "crew",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "정규직 연구직 A1~A4 각 1명, 무기계약직 연구직 B1 1명을 뽑아요.",
+    "columns": [
+     "A1",
+     "A2",
+     "A3",
+     "A4",
+     "B1"
+    ],
+    "rows": [
+     {
+      "label": "정규직",
+      "values": [
+       1,
+       1,
+       1,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "무기계약직",
+      "values": [
+       null,
+       null,
+       null,
+       null,
+       1
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "대졸 이상",
+    "text": "직무별 관련전공 학사학위 이상 보유자(또는 동등 경력자)만 지원 가능해요",
+    "open": false
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 11일~24일",
+     "desc": "전공적합성(25) 직무적합성(45) 역량(30) 가점(29)",
+     "note": "최종 채용인원의 40배수 내외 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "1월 12일(화)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기전형(NCS 직업기초능력평가)",
+     "date": "1월 16일(토)",
+     "desc": "NCS직업기초능력평가 50문항(60분)",
+     "note": "최종 채용인원의 10배수 내외 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기전형 합격자 발표",
+     "date": "1월 25일(월)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 전공세미나면접",
+     "date": "2월 2일~4일",
+     "desc": "채용분야 관련 주제 프레젠테이션 면접",
+     "note": "최종 채용인원의 5배수 내외 선발"
+    },
+    {
+     "type": "notice",
+     "label": "전공세미나면접 합격자 발표",
+     "date": "2월 10일(수)"
+    },
+    {
+     "type": "step",
+     "title": "4단계 — 전문·소양면접",
+     "date": "2월 16일~18일",
+     "desc": "1대多 방식의 전문(50) 및 소양(50) 면접",
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "3월 4일(목)",
+     "desc": "2027년 3월 22일(월) 입사 예정",
+     "note": null
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기는 NCS 직업기초능력평가 50문항(60분)으로 봐요.",
+    "highlight": "50문항",
+    "subjects": [
+     {
+      "name": "NCS 직업기초능력평가",
+      "count": "50문항(60분)",
+      "scope": "문제해결능력, 수리능력, 의사소통능력, 자원관리능력, 정보능력, 조직이해능력",
+      "note": null,
+      "ncs": true
+     }
+    ],
+    "callout": null
+   }
+  }
+ },
+ "307984": {
+  "at": "2026-12-13 07:40",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307984.html",
+  "source": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고.pdf",
+  "parts": [
+   "language",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 10일~23일",
+     "desc": "응시자격·우대사항·가점사항 확인(입사지원서·역량기술서·자기소개서)",
+     "note": "27배수(81명) 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류합격자 발표",
+     "date": "12월 30일(수) 전후"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기전형",
+     "date": "1월 9일(토) 예정",
+     "desc": "NCS 직업기초능력평가(의사소통·수리·문제해결·자원관리·조직이해)",
+     "note": "6배수(18명) 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기합격자 발표",
+     "date": "1월 12일(화) 전후"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접전형",
+     "date": "1월 15일(금) 예정",
+     "desc": "경험·상황면접 중심의 종합평가(다대일 면접)",
+     "note": null
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "1월 26일(화) 예정",
+     "desc": "합격자 검증 등 진행 후 공고",
+     "note": null
+    }
+   ],
+   "language": {
+    "title": "어학 가점 (서류전형)",
+    "text": "공인어학시험 성적이 있으면 서류전형에서 최대 5점의 가점을 받을 수 있어요. 토익 870점 이상이면 만점이에요.",
+    "highlight": "870점 이상"
+   },
+   "written": {
+    "summary": "필기는 NCS 직업기초능력평가로 의사소통·수리·문제해결·자원관리·조직이해능력을 평가해요.",
+    "highlight": null,
+    "subjects": [
+     {
+      "name": "NCS 직업기초능력평가",
+      "count": null,
+      "scope": "의사소통능력, 수리능력, 문제해결능력, 자원관리능력, 조직이해능력",
+      "note": null,
+      "ncs": true
+     }
+    ],
+    "callout": null
+   }
+  }
  }
 }
