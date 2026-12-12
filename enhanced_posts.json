@@ -24226,5 +24226,120 @@
    "language": null,
    "written": null
   }
+ },
+ "307978": {
+  "at": "2026-12-12 15:06",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307978.html",
+  "source": "(채용공고문) 2027년 상반기 공개채용.hwpx",
+  "parts": [
+   "crew",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "무기계약직(공무/영업) 85명, 기간제(체험형 청년인턴·육아휴직) 83명을 뽑아요.",
+    "columns": [
+     "승무직",
+     "열차직",
+     "숙사직",
+     "관광테마직",
+     "역무직",
+     "주차직"
+    ],
+    "rows": [
+     {
+      "label": "무기계약직(공무/영업)",
+      "values": [
+       null,
+       3,
+       14,
+       null,
+       56,
+       12
+      ]
+     },
+     {
+      "label": "기간제(체험형 청년인턴·육아휴직)",
+      "values": [
+       49,
+       7,
+       20,
+       5,
+       2,
+       null
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "학력과 성별 등에 제한없이 지원 가능해요",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 24일~12월 28일",
+     "desc": "응시자격·결격사유·자기소개서 가이드라인 심사",
+     "note": "10배수 이내(일부 5배수)"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 결과발표",
+     "date": "12월 29일(화)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 온라인 인적성검사",
+     "date": "12월 29일~12월 31일",
+     "desc": "공직자 기본자세 관련 성향검사(청렴, 갑질 등)",
+     "note": "적부 판정"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 필기전형",
+     "date": "1월 2일(토)",
+     "desc": "NCS직업기초능력 25문항, 100점 만점",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기전형 결과발표",
+     "date": "1월 7일(목)"
+    },
+    {
+     "type": "step",
+     "title": "4단계 — 면접전형",
+     "date": "1월 11일~1월 15일",
+     "desc": "다대다 면접, 직무관련 경력·경험 평가(100점)",
+     "note": "1배수 선발(예비 2배수)"
+    },
+    {
+     "type": "final",
+     "title": "최종합격자 발표",
+     "date": "1월 27일(수)",
+     "desc": "제출서류 검증 및 채용점검위원회 후 임용"
+    }
+   ],
+   "language": null,
+   "written": {
+    "summary": "필기전형은 NCS직업기초능력평가 25문항으로 봐요.",
+    "highlight": "25문항",
+    "subjects": [
+     {
+      "name": "NCS직업기초능력",
+      "count": "25문항",
+      "scope": null,
+      "note": "50점 미만 시 불합격",
+      "ncs": true
+     }
+    ],
+    "callout": null
+   }
+  }
  }
 }
