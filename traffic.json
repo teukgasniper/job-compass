@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 07:40",
+ "updated": "2026-12-13 22:48",
  "days": 60,
  "note": "daily[host][YYYYMMDD] = [페이지뷰, 세션, 사용자] / sources[host][날짜] = {유입경로: 페이지뷰}",
  "daily": {
@@ -301,13 +301,13 @@
    ],
    "20261212": [
     1758,
-    1089,
-    994
+    1090,
+    980
    ],
    "20261213": [
-    434,
-    259,
-    236
+    1773,
+    1055,
+    947
    ]
   },
   "hiring03.ddolbestory.com": {
@@ -608,13 +608,13 @@
    ],
    "20261212": [
     1161,
-    504,
+    503,
     495
    ],
    "20261213": [
-    360,
-    135,
-    133
+    1241,
+    525,
+    503
    ]
   },
   "ac.ddolbestory.com": {
@@ -916,12 +916,12 @@
    "20261212": [
     26,
     13,
-    10
+    9
    ],
    "20261213": [
-    1,
-    2,
-    1
+    14,
+    11,
+    7
    ]
   },
   "hiring01.ddolbestory.com": {
@@ -1452,21 +1452,21 @@
     "chatgpt.com": 1
    },
    "20261212": {
-    "(direct)": 1596,
-    "l.threads.com": 65,
-    "(not set)": 63,
+    "(direct)": 1652,
+    "l.threads.com": 66,
+    "chatgpt.com": 14,
     "naver": 11,
     "google": 10,
-    "chatgpt.com": 8,
     "m.search.naver.com": 5
    },
    "20261213": {
-    "(direct)": 375,
-    "(not set)": 19,
+    "(direct)": 1501,
+    "(not set)": 127,
+    "l.threads.com": 111,
     "chatgpt.com": 18,
-    "l.threads.com": 18,
-    "google": 3,
-    "naver": 1
+    "naver": 9,
+    "google": 5,
+    "m.search.naver.com": 2
    }
   },
   "hiring03.ddolbestory.com": {
@@ -1988,22 +1988,22 @@
     "chatgpt.com": 1
    },
    "20261212": {
-    "(direct)": 982,
-    "(not set)": 92,
-    "l.threads.com": 40,
-    "naver": 15,
+    "(direct)": 1035,
+    "l.threads.com": 41,
+    "chatgpt.com": 39,
+    "naver": 17,
+    "m.search.naver.com": 16,
     "google": 11,
-    "m.search.naver.com": 10,
-    "chatgpt.com": 9,
-    "facebook.com": 1
+    "facebook.com": 1,
+    "threads": 1
    },
    "20261213": {
-    "(direct)": 270,
-    "(not set)": 34,
-    "naver": 23,
+    "(direct)": 928,
+    "(not set)": 179,
+    "l.threads.com": 76,
+    "naver": 34,
     "chatgpt.com": 15,
-    "l.threads.com": 13,
-    "m.search.naver.com": 4,
+    "m.search.naver.com": 8,
     "google": 1
    }
   },
@@ -2363,12 +2363,15 @@
    },
    "20261212": {
     "(direct)": 15,
-    "(not set)": 5,
-    "naver": 4,
-    "m.search.naver.com": 2
+    "m.search.naver.com": 7,
+    "naver": 4
    },
    "20261213": {
-    "naver": 1
+    "(direct)": 5,
+    "naver": 4,
+    "(not set)": 2,
+    "m.search.naver.com": 2,
+    "google": 1
    }
   },
   "hiring01.ddolbestory.com": {
