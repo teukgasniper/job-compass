@@ -24870,5 +24870,294 @@
    "language": null,
    "written": null
   }
+ },
+ "307998": {
+  "at": "2026-12-14 14:52",
+  "url": "https://hiring03.ddolbestory.com/2026/12/kdn-307998.html",
+  "source": "1. 모집공고.hwp",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "OPGW 전공 170명, 조공 55명, 접속공 25명, 접속조공 20명, 비행장치조종원 15명, 영상촬영조종원 15명을 뽑아요.",
+    "columns": [
+     "OPGW 전공",
+     "OPGW 조공",
+     "OPGW 접속공",
+     "OPGW 접속조공",
+     "비행장치조종원",
+     "영상촬영조종원"
+    ],
+    "rows": [
+     {
+      "label": "모집인원",
+      "values": [
+       170,
+       55,
+       25,
+       20,
+       15,
+       15
+      ]
+     }
+    ],
+    "note": null
+   },
+   "edu": null,
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 10일~24일",
+     "desc": "지원서·경력증빙 등 제출서류 심사",
+     "note": null
+    },
+    {
+     "type": "notice",
+     "label": "서류 결과발표",
+     "date": "12월 31일(목)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 면접 및 등급심사",
+     "date": "1월 11일~15일",
+     "desc": "경력 50점 + 면접(일반 20점, 실무 30점)",
+     "note": "70점 이상 합격"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "2월 1일(월) 이전",
+     "desc": null,
+     "note": null
+    }
+   ],
+   "language": null,
+   "written": null
+  }
+ },
+ "307767": {
+  "at": "2026-12-14 14:52",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307767.html",
+  "source": "채용공고.pdf",
+  "parts": [
+   "language",
+   "written",
+   "steps"
+  ],
+  "data": {
+   "crew": null,
+   "edu": {
+    "label": "학력무관",
+    "text": "성별, 연령, 학력 무관",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": null,
+     "desc": "자기소개서+경력+어학성적 정성·정량 평가",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류전형 합격자 발표",
+     "date": "12월 22일(화)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 필기전형",
+     "date": "12월 26일(토)",
+     "desc": "인성검사(137문항)+직업기초능력평가(50문항)",
+     "note": "3배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "필기전형 합격자 발표",
+     "date": "12월 29일(화)"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접전형",
+     "date": "1월 5일~7일",
+     "desc": "직무능력검증 면접 및 인성 면접 종합평가",
+     "note": "총점 80점 이상 합격"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "1월 12일(화)",
+     "desc": "조건부 임용 후 결격사유 확인하여 최종 임용",
+     "note": null
+    }
+   ],
+   "language": {
+    "title": "서류전형 어학 가산점",
+    "text": "토익 775점, 텝스 700점, 토플 CBT 220점·iBT 83점 이상이면 서류 가산점 5점을 받아요.",
+    "highlight": "775점"
+   },
+   "written": {
+    "summary": "필기는 인성검사(137문항)와 NCS 직업기초능력평가(50문항)로 봐요.",
+    "highlight": "50문항",
+    "subjects": [
+     {
+      "name": "인성검사",
+      "count": "137문항",
+      "scope": null,
+      "note": "면접전형 시 참고자료로 활용",
+      "ncs": false
+     },
+     {
+      "name": "직업기초능력평가",
+      "count": "50문항",
+      "scope": "의사소통능력, 수리능력, 조직이해, 정보능력, 기술능력",
+      "note": null,
+      "ncs": true
+     }
+    ],
+    "callout": null
+   }
+  }
+ },
+ "307842": {
+  "at": "2026-12-14 14:52",
+  "url": "https://hiring03.ddolbestory.com/2026/12/job-307842.html",
+  "source": "2026년 제4차 한국자활복지개발원 직원채용 공고문.pdf",
+  "parts": [
+   "crew",
+   "steps"
+  ],
+  "data": {
+   "crew": {
+    "summary": "정규직 1명, 무기계약직 3명, 기간제계약직 5명 총 9명을 뽑아요.",
+    "columns": [
+     "정규직",
+     "무기계약직",
+     "기간제계약직"
+    ],
+    "rows": [
+     {
+      "label": "일반행정(경영지원)",
+      "values": [
+       1,
+       null,
+       null
+      ]
+     },
+     {
+      "label": "정보기술",
+      "values": [
+       null,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "일반행정(자산형성지원)",
+      "values": [
+       null,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "시설관리(경비)",
+      "values": [
+       null,
+       1,
+       null
+      ]
+     },
+     {
+      "label": "정보보안",
+      "values": [
+       null,
+       null,
+       1
+      ]
+     },
+     {
+      "label": "일반행정(통계)",
+      "values": [
+       null,
+       null,
+       1
+      ]
+     },
+     {
+      "label": "일반행정(노숙인 교육)",
+      "values": [
+       null,
+       null,
+       1
+      ]
+     },
+     {
+      "label": "시설관리(미화)",
+      "values": [
+       null,
+       null,
+       1
+      ]
+     },
+     {
+      "label": "일반행정(홍보)",
+      "values": [
+       null,
+       null,
+       1
+      ]
+     }
+    ],
+    "note": "시설관리(경비)는 보훈제한경쟁, 일반행정(홍보)는 육아휴직대체 기간제예요."
+   },
+   "edu": {
+    "label": "학력무관",
+    "text": "성별, 연령, 학력 등 제한없음(인사규정 결격사유 제외)",
+    "open": true
+   },
+   "restriction": null,
+   "steps": [
+    {
+     "type": "step",
+     "title": "1단계 — 서류전형",
+     "date": "12월 4일~12월 18일",
+     "desc": "직무관련 교육·자격, 경력, 전문성 등 평가",
+     "note": "5배수 선발"
+    },
+    {
+     "type": "notice",
+     "label": "서류 합격자 발표",
+     "date": "12월 31일(목)"
+    },
+    {
+     "type": "step",
+     "title": "2단계 — 인성검사",
+     "date": "12월 31일~1월 5일",
+     "desc": "온라인 인성검사, 정규직·무기계약직 대상",
+     "note": "면접 참고자료로 활용"
+    },
+    {
+     "type": "step",
+     "title": "3단계 — 면접전형",
+     "date": "1월 7일(목)",
+     "desc": "직무수행 능력 및 적격성 면접",
+     "note": "1배수 선발"
+    },
+    {
+     "type": "final",
+     "title": "최종 합격자 발표",
+     "date": "1월 12일(화)",
+     "desc": "서류제출 및 결격사유 조회 후 임용"
+    }
+   ],
+   "language": null,
+   "written": null
+  }
  }
 }
