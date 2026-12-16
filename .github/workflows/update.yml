@@ -87,7 +87,11 @@ jobs:
           WORK24_EMPLOY_KEY: ${{ secrets.WORK24_EMPLOY_KEY }}      # [2026-11-27] 고용24 채용정보 (공공기관 자회사, 기업회원 키)
         run: python fetch_jobs.py
 
+      # [2026-12-17] hiring03 본문 자동발행 중지 (블로거 스팸 자동발행 정책 강화 대응)
+      #              → 새 카드는 본문 글이 없으니 블팟 카드가 원문 채용공고로 바로 연결됨
+      #              다시 켜려면 Settings → Variables 에 BLOG_AUTO_PUBLISH = on
       - name: 상세 글 자동 발행 (hiring03)
+        if: vars.BLOG_AUTO_PUBLISH == 'on'
         continue-on-error: true      # 발행이 실패해도 카드 데이터 배포는 계속
         env:
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}

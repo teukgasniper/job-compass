@@ -35,6 +35,9 @@ concurrency:
 
 jobs:
   manual:
+    # [2026-12-17] 3시간 예약 발행 중지 (블로거 자동발행 정책 강화) — 버튼으로 누를 때만 실행
+    #              다시 켜려면 Settings → Variables 에 BLOG_AUTO_PUBLISH = on
+    if: github.event_name != 'schedule' || vars.BLOG_AUTO_PUBLISH == 'on'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

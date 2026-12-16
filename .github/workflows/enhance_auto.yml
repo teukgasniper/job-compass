@@ -21,7 +21,8 @@ jobs:
   auto-enhance:
     runs-on: ubuntu-latest
     # 예약 실행은 Variables 의 AUTO_ENHANCE 가 'on' 일 때만 (수동 실행은 항상 가능)
-    if: github.event_name == 'workflow_dispatch' || vars.AUTO_ENHANCE == 'on'
+    # [2026-12-17] 블로거 자동발행 중지에 맞춰 예약 보강도 BLOG_AUTO_PUBLISH = on 일 때만
+    if: github.event_name == 'workflow_dispatch' || (vars.AUTO_ENHANCE == 'on' && vars.BLOG_AUTO_PUBLISH == 'on')
     env:
       ENHANCE_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
     steps:
