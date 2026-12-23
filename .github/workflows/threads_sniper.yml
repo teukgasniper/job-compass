@@ -46,8 +46,9 @@ jobs:
           COMMENT_LINK: ${{ vars.COMMENT_LINK_SNIPER || 'profile' }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           JITTER_MAX_MIN: ${{ github.event_name != 'workflow_dispatch' && '15' || '0' }}
-          MIN_GAP_MIN: ${{ github.event_name != 'workflow_dispatch' && '160' || '60' }}   # [2026-10-22] 자동 실행은 160분 → 매시간 깨우므로 실제 약 3시간 간격 (2시간 → 3시간)
-          QUIET_HOURS: ${{ github.event_name != 'workflow_dispatch' && '2-6' || '' }}   # [2026-11-06] 자동 실행은 새벽 2시~6시(KST) 발행 안 함
+          MIN_GAP_MIN: ${{ github.event_name != 'workflow_dispatch' && '60' || '60' }}   # [2026-12-23] 직접 올린 글(수동 포함 모든 글)과는 최소 1시간
+          AUTO_GAP_MIN: ${{ github.event_name != 'workflow_dispatch' && '230' || '0' }}   # [2026-12-23] 자동글끼리 약 4시간 간격 (매시간 깨우므로 230분 → 실제 4시간)
+          QUIET_HOURS: ${{ github.event_name != 'workflow_dispatch' && '0-8' || '' }}   # [2026-12-23] 자동 실행은 오전 8시~밤 12시(KST)만 — 0시~8시 쉼
         run: python publish_to_threads.py
 
       - name: 사용 기록 저장
