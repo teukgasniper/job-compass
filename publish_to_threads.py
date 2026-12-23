@@ -123,6 +123,7 @@ CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "").strip() or "claude-sonnet-5"
 FALLBACK_MODEL = "claude-sonnet-4-6"
 JITTER_MAX_MIN = int(os.environ.get("JITTER_MAX_MIN", "0") or 0)
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "60") or 60)   # 계정 발행 최소 간격(분) — 수동·자동 겹침 방지
+AUTO_GAP_MIN = int(os.environ.get("AUTO_GAP_MIN", "0") or 0)    # [2026-12-23] 자동글끼리 최소 간격(분) — 4시간 주기, 직접 올린 글은 MIN_GAP_MIN(1시간)만 띄움
 QUIET_HOURS = os.environ.get("QUIET_HOURS", "").strip()         # [2026-11-06] 발행 쉬는 시간(KST) "2-6" = 02:00~05:59 — 자동 실행만 (워크플로우에서 지정)
 NEW_DAYS = int(os.environ.get("NEW_DAYS", "3") or 3)            # [2026-10-15] 접수 시작 N일 이내 = 1순위 신규
 MANUAL_URGENT_DAYS = 3   # [2026-10-17] 수동 공고 마감 임박 = D-2 ~ D-3 ([2026-10-21] D-1 제외), 전체 계정 통틀어 ⚠️ 글 1번
@@ -2657,7 +2658,23 @@ def minutes_since_last_post(state: dict):
     return None
 
 
+def minutes_since_last_auto(state: dict):
+    """[2026-12-23] 이 계정의 마지막 '자동' 발행 후 지난 분 — 직접 올린 글(synced)은 빼고 기록 기준"""
+    ats = [p.get("at") for p in state.get("posts", []) if p.get("at") and not p.get("synced")]
+    if not ats:
+        return None
+    last = dt.datetime.strptime(max(ats), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+    return (dt.datetime.now(dt.timezone.utc) - last).total_seconds() / 60
+
+
 def too_soon(state: dict, where: str) -> bool:
+    if AUTO_GAP_MIN > 0:
+        agap = minutes_since_last_auto(state)
+        if agap is not None and agap < AUTO_GAP_MIN:
+            left = int(AUTO_GAP_MIN - agap) + 1
+            print(f"[건너뜀] 마지막 자동 발행 후 {int(agap)}분 — 자동글 간격 {AUTO_GAP_MIN}분 ({where}). {left}분 뒤부터 가능")
+            summary(f"### ⏭️ 건너뜀\n마지막 자동 발행 후 {int(agap)}분 — 자동글 최소 {AUTO_GAP_MIN}분 간격 ({left}분 뒤부터 가능)")
+            return True
     gap = minutes_since_last_post(state)
     if gap is not None and gap < MIN_GAP_MIN:
         left = int(MIN_GAP_MIN - gap) + 1
