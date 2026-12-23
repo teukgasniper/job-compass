@@ -161,6 +161,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 # ─────────────────────────── 필터·스코어링 (지침서 4장) ───────────────────────────
 GOOD_HIRE = ("정규직", "무기계약직", "청년인턴(채용형)")
 NEWBIE_OK = ("신입",)
+PHARM_RE = re.compile(r"(?<!제)약사|약무")   # [2026-12-23] 약사·약무직 제외
 DOCTOR_WORDS = ("전임의", "레지던트", "전공의", "수련의", "의사직", "전문의", "임상강사", "일반의",
                 "진료전담", "전담의", "진료교수")   # [2026-10-12] 진료전담교수 등 추가
 BRANDS = (
@@ -213,7 +214,7 @@ def is_gojobs(job: dict) -> bool:
 
 # [2026-10-14] 나라일터는 제목으로만 판단 — '공무직'(무기계약 근로자)이 들어간 공고만 통과, 기간제·대체·시간제 등은 제외
 GOJOBS_OK_RE = re.compile(r"공무직|상시계약집배원|상시집배원|무기계약")
-GOJOBS_BAD_RE = re.compile(r"기간제|대체|육아휴직|한시|단시간|시간제|시간선택|(?<!무기)계약직|임기제|인턴|장애인\s*구분|결과|면접\s*안내")
+GOJOBS_BAD_RE = re.compile(r"기간제|육아휴직|한시|단시간|시간제|시간선택|(?<!무기)계약직|임기제|인턴|장애인\s*구분|결과|면접\s*안내")
 _GOJOBS_UNIT_RE = re.compile(r"(팀|과|실|담당관|대변인|정책관|연구부|사업부|지원단|관리국)$")
 
 
@@ -292,7 +293,7 @@ NOT_NEWBIE_RE = re.compile(
     r"원장\s*(공모|모집|선발|\()|관장|보건소장|경력경쟁|전임교원|교수|연구위원|박사후|박사급|"
     r"위촉연구원|추천선발|단원\s*모집|필기시험\s*일시|시험\s*장소|일정\s*변경|합격자")
 # 계약직·경력직은 제목에 정규직·채용형·신입이 같이 있으면 통과 (예: "경력직 및 채용형인턴", "정규직 조리사, 계약직…")
-SOFT_NOT_NEWBIE_RE = re.compile(r"(?<!무기)계약직|경력직(?!원)")
+SOFT_NOT_NEWBIE_RE = re.compile(r"(?<!무기)계약직")   # [2026-12-23] 경력직 제외 해제 — 경력 공고도 후보 (순위만 낮게)
 
 
 def not_newbie(title: str) -> bool:
@@ -348,10 +349,10 @@ def eligible(job: dict, today: dt.date) -> bool:
         #              (hire_parts가 체험형을 단점으로 분류 → 고용형태 칸 빼고 넘김, CONTRACT_WORD_RE가 '체험형' 언급 차단)
         if not any(h in hire for h in GOOD_HIRE) and "체험형" not in hire and "체험형" not in title:
             return False
-        se = job.get("recrutSeNm") or ""
-        if not (any(n in se for n in NEWBIE_OK) or "무관" in se):
-            return False
+        # [2026-12-23] 경력 전용 공고도 후보 — 수동·자동 통일 (점수에서 신입 > 신입+경력 > 경력 순)
     if any(w in title for w in DOCTOR_WORDS):
+        return False
+    if PHARM_RE.search(title):                    # [2026-12-23] 약사·약무직 제외 (수동·자동 통일)
         return False
     # [2026-10-26] 체험형 인턴 제목 제외 해제 (이전 2026-10-22: 제목이 '체험형'이면 제외)
     #              단, 고용형태 칸이 '채용형'으로 잘못 들어온 체험형 공고는 '채용형 인턴'으로 쓰이지 않게 고용형태를 체험형으로 바로잡음
@@ -397,6 +398,13 @@ def score(job: dict, today: dt.date) -> float:
         s += 20
     if is_private(job):                           # 민간: 인원 점수가 없으니 이름값으로 보정
         s += 45 if job.get("bizType") == "대기업" else 15
+    se = (job.get("recrutSeNm") or "").replace(" ", "")   # [2026-12-23] 신입 > 신입+경력 > 경력 (수동·자동 통일)
+    if se == "신입":
+        s += 15
+    elif "신입" in se or "무관" in se:
+        s += 5
+    elif se == "경력":
+        s -= 20
     d = dday(job.get("pbancEndYmd", ""), today)
     if job.get("always"):                         # [2026-10-08] 상시채용(수동 공고)은 마감 임박 가산 없음
         pass
