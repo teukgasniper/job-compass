@@ -536,6 +536,23 @@
    "comment_id": "18140169913679318",
    "at": "2026-12-24 17:37",
    "views": 179
+  },
+  {
+   "id": "CE-82623",
+   "instNm": "경상북도김천의료원",
+   "title": "경상북도 김천의료원 정규직 간호사 채용",
+   "combo_idx": 10,
+   "combo_v": 3,
+   "combo_cat": "urgent",
+   "hook": "⚠️공공병원 정규직 간호사직\n모레 지나면 접수 닫힘",
+   "closer": "공공병원 정규직 자리, 이번 주 넘기면 없음",
+   "hook_type": "plain",
+   "tier": 2,
+   "logo": false,
+   "urgent": true,
+   "thread_id": "18235773349327097",
+   "comment_id": "18124673855050373",
+   "at": "2026-12-24 22:31"
   }
  ],
  "views_refreshed_at": "2026-12-24 20:19",
