@@ -626,6 +626,23 @@
    "comment_id": "17949349098382189",
    "at": "2026-12-25 21:30",
    "views": 1306
+  },
+  {
+   "id": "WK-188754",
+   "instNm": "컬리",
+   "title": "자금 운용 및 여신/신용 관리 담당자",
+   "combo_idx": 11,
+   "combo_v": 3,
+   "combo_cat": "urgent",
+   "hook": "⚠️12월 31일 넘기면 마감\n서울 정규직으로 자금 운용 맡는 자리",
+   "closer": "이 자금 운용 자리, 목요일 넘기면 올해는 더 없음",
+   "hook_type": "plain",
+   "tier": 2,
+   "logo": false,
+   "urgent": true,
+   "thread_id": "18138406178493669",
+   "comment_id": "18139378255773643",
+   "at": "2026-12-28 08:25"
   }
  ],
  "views_refreshed_at": "2026-12-28 03:19",
