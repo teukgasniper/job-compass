@@ -1063,6 +1063,17 @@ def private_edu_ok(post_text: str) -> bool:
     return bool(re.search(r"학력\s*(및\s*경력\s*)?(무관|제한\s*없)|고졸|고등학교|학사|대졸|전문학사|초대졸|4년제|2~3년제|대학(교)?\s*(졸업|재학)", sec))
 
 
+def private_data_edu_ok(job: dict) -> bool:
+    """[2026-12-28] 본문 글이 없는 민간 공고: 공고 데이터의 학력 칸으로 확인 (본문 자동발행 중지 후 새 공고엔 본문이 없음)
+    학력 칸은 fetch_jobs.fix_edu가 원문 지원자격 문장으로 보정한 값 — 빈 값·석사/박사만 있거나 제목에 석·박사가 있으면 제외
+    (학력은 확인용으로만 쓰고 글에는 안 씀)"""
+    edu = [e.strip() for e in (job.get("acbgCondNmLst") or "").split(",") if e.strip()]
+    if not any(e not in ("석사", "박사") and has_value(e) for e in edu):
+        return False
+    title = job.get("recrutPbancTtl") or ""
+    return not re.search(r"석\s*[/·,]?\s*박사|석사|박사", title) or "학사" in title
+
+
 OPEN_FACT_RE = r"학력\s*(및\s*경력\s*)?무관|학력·?나이·?경력\s*제한|자소서\s*(평가\s*)?(없|폐지)|나이\s*제한\s*(없|폐지)|누구나\s*지원"
 
 
@@ -2730,6 +2741,15 @@ def main():
     if skip_env:
         print(f"이 계정 제외 공고 {len(skip_env)}개: " + ", ".join(sorted(skip_env)))
         excluded |= skip_env
+    # [2026-12-28] 본문 글도 없고 데이터로도 학력 확인이 안 되는 민간 공고는 처음부터 후보에서 뺌
+    #              (이런 공고가 12번 시도를 다 써버려 공공으로도 못 넘어가고 '발행할 공고 없음'이 반복되던 문제)
+    bad_priv = {str(j["recrutPblntSn"]) for j in jobs
+                if is_private(j) and not j.get("_manual") and not posts.get(str(j["recrutPblntSn"]))
+                and not private_data_edu_ok(j)}
+    if bad_priv:
+        print(f"학력 확인이 안 되는 민간 공고 {len(bad_priv)}개는 후보에서 제외")
+        excluded |= bad_priv
+    n_priv_fail = 0
     job, post, post_text, borrow = None, None, "", None
     global FORCE_PUBLIC
     for _ in range(12):                              # [2026-11-03] 6 → 12 (민간 제외 뒤 공공으로 다시 고를 여유)
@@ -2741,10 +2761,13 @@ def main():
             break
         post = posts.get(str(job["recrutPblntSn"]))
         post_text = fetch_post_text(post) if post else ""
-        if is_private(job) and not job.get("_manual") and not private_edu_ok(post_text):   # 수동 공고 학력은 직접 입력값이라 신뢰
+        if is_private(job) and not job.get("_manual") and not (private_edu_ok(post_text) if post else private_data_edu_ok(job)):   # 수동 공고 학력은 직접 입력값이라 신뢰
             print(f"[제외] 민간 공고 학력 확인 불가(본문 없음·석사/박사 전용): {job['instNm']} / {job['recrutPbancTtl']}")
             excluded.add(str(job["recrutPblntSn"]))
             job = None
+            n_priv_fail += 1
+            if n_priv_fail >= 3:                     # [2026-12-28] 민간이 3번 탈락하면 남은 시도는 공공으로
+                FORCE_PUBLIC = True
             continue
         # [2026-10-12] 클린아이는 학력 칸이 없음 → 공고문을 읽어 확인 (저장값 있으면 그대로, 못 찾으면 학력 언급 없이 발행)
         # [2026-10-15] 같은 호출로 실제 모집 직무·주력 고용형태도 확인 → 요양보호사·미화 등 현장직이나 계약직·시간제가 주력이면 제외
