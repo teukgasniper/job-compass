@@ -716,6 +716,23 @@
    "comment_id": "17895261975688910",
    "at": "2026-12-29 12:32",
    "views": 268
+  },
+  {
+   "id": 308260,
+   "instNm": "분당서울대학교병원",
+   "title": "분당서울대학교병원 신입(사무직) 직원 채용공고",
+   "combo_idx": 10,
+   "combo_v": 3,
+   "combo_cat": "urgent",
+   "hook": "⚠️모레면 끝나는 접수\n경기 대학병원 정규직 사무직",
+   "closer": "모레 지나면 올해 마지막 기회임",
+   "hook_type": "plain",
+   "tier": 2,
+   "logo": false,
+   "urgent": true,
+   "thread_id": "18670485520042655",
+   "comment_id": "17982143649158085",
+   "at": "2026-12-29 17:29"
   }
  ],
  "views_refreshed_at": "2026-12-29 16:19",
