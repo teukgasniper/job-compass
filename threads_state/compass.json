@@ -4212,6 +4212,23 @@
    "comment_id": "17988117722907921",
    "at": "2026-12-30 14:09",
    "views": 72
+  },
+  {
+   "id": "WK-190664",
+   "instNm": "에스케이쉴더스",
+   "title": "IT 서비스 운영/관리 경력직 채용",
+   "combo_idx": 8,
+   "combo_v": 3,
+   "combo_cat": "fact",
+   "hook": "📍정규직 + 서울 근무 + SK 계열사\n보안업체가 IT 운영 인력을 뽑음",
+   "closer": "보안회사가 IT 운영 인력까지 직접 뽑는 경우, 자주 없음",
+   "hook_type": "plain",
+   "tier": 1,
+   "logo": true,
+   "urgent": false,
+   "thread_id": "17965779504297592",
+   "comment_id": "18008216252805864",
+   "at": "2026-12-30 20:12"
   }
  ],
  "views_refreshed_at": "2026-12-30 16:56",
