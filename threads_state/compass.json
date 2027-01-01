@@ -4302,6 +4302,23 @@
    "comment_id": "18116595365320048",
    "at": "2027-01-01 09:13",
    "views": 133
+  },
+  {
+   "id": "CE-82968",
+   "instNm": "인천글로벌캠퍼스운영재단",
+   "title": "2026년도 제4차 직원채용 공고",
+   "combo_idx": 8,
+   "combo_v": 3,
+   "combo_cat": "monologue",
+   "hook": "📍올해는 오래 다닐 곳 하나만\n인천 무기계약직 14명 보고 감",
+   "closer": "오래 다닐 곳 하나 고르려면 이 공고부터 보면 됨",
+   "hook_type": "plain",
+   "tier": 1,
+   "logo": true,
+   "urgent": false,
+   "thread_id": "17874795063656977",
+   "comment_id": "17981958267200921",
+   "at": "2027-01-01 14:11"
   }
  ],
  "views_refreshed_at": "2027-01-01 10:56",
