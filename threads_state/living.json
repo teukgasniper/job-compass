@@ -971,6 +971,23 @@
    "at": "2027-01-01 18:00",
    "synced": true,
    "views": 28
+  },
+  {
+   "id": "CE-82955",
+   "instNm": "울산광역시중구도시관리공단",
+   "title": "2026년 제5회 직원 공개채용 공고(일반직)",
+   "combo_idx": 7,
+   "combo_v": 3,
+   "combo_cat": "sniper",
+   "hook": "📍울산 중구 도시 살림 맡는\n공단이 정규직 뽑고 있음",
+   "closer": "도시 관리 맡는 공단 공채, 울산 살면 안 볼 이유가 없음",
+   "hook_type": "plain",
+   "tier": 1,
+   "logo": true,
+   "urgent": false,
+   "thread_id": "17922690930261894",
+   "comment_id": "18114641477184533",
+   "at": "2027-01-01 19:27"
   }
  ],
  "views_refreshed_at": "2027-01-01 18:19",
